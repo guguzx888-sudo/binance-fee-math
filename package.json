@@ -1,0 +1,46 @@
+{
+  "name": "binance-fee-math",
+  "version": "1.1.0",
+  "description": "Zero-dependency fixed-point Binance.com Global Spot & USD-M Futures fee calculator, VIP 3+ rebate cliff model, BNB break-even math, and open JSON/CSV fee datasets.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./schedule": "./src/schedule.js",
+    "./data/binance-fees.v1.json": "./data/binance-fees.v1.json"
+  },
+  "bin": {
+    "binance-fee-math": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "data/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "binance",
+    "trading-fees",
+    "crypto",
+    "spot",
+    "futures",
+    "basis-points",
+    "bnb-discount",
+    "calculator",
+    "quant"
+  ],
+  "homepage": "https://bpsfees.com/en/calculator/",
+  "author": "BasisPoint Research (https://bpsfees.com)",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
