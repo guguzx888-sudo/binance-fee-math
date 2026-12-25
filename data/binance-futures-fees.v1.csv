@@ -1,0 +1,11 @@
+entity_scope,verified_at,market,vip_level,tier_label,volume_30d_usd_min,bnb_balance_min,nominal_maker_bps,nominal_taker_bps,bnb_paid_maker_bps,bnb_paid_taker_bps,rebate_eligible,modeled_referral_rebate_pct,effective_net_maker_bps,effective_net_taker_bps,effective_net_taker_pct,total_taker_reduction_pct
+Binance.com (Global),2026-12-23,futures,0,Regular,0,0,2.00,5.00,1.8000,4.5000,true,10,1.6200,4.0500,0.0405%,19.00
+Binance.com (Global),2026-12-23,futures,1,VIP 1,5000000,5,1.80,5.00,1.6200,4.5000,true,10,1.4580,4.0500,0.0405%,19.00
+Binance.com (Global),2026-12-23,futures,2,VIP 2,10000000,25,1.60,4.00,1.4400,3.6000,true,10,1.2960,3.2400,0.0324%,19.00
+Binance.com (Global),2026-12-23,futures,3,VIP 3,50000000,100,1.20,3.20,1.0800,2.8800,false,0,1.0800,2.8800,0.0288%,10.00
+Binance.com (Global),2026-12-23,futures,4,VIP 4,600000000,500,1.00,3.00,0.9000,2.7000,false,0,0.9000,2.7000,0.0270%,10.00
+Binance.com (Global),2026-12-23,futures,5,VIP 5,1000000000,1000,0.80,2.70,0.7200,2.4300,false,0,0.7200,2.4300,0.0243%,10.00
+Binance.com (Global),2026-12-23,futures,6,VIP 6,2500000000,1750,0.60,2.50,0.5400,2.2500,false,0,0.5400,2.2500,0.0225%,10.00
+Binance.com (Global),2026-12-23,futures,7,VIP 7,5000000000,3000,0.40,2.20,0.3600,1.9800,false,0,0.3600,1.9800,0.0198%,10.00
+Binance.com (Global),2026-12-23,futures,8,VIP 8,12500000000,4500,0.20,2.00,0.1800,1.8000,false,0,0.1800,1.8000,0.0180%,10.00
+Binance.com (Global),2026-12-23,futures,9,VIP 9,25000000000,5500,0.00,1.70,0.0000,1.5300,false,0,0.0000,1.5300,0.0153%,10.00
