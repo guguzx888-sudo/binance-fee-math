@@ -4,8 +4,9 @@ Zero-dependency, fixed-point JavaScript/TypeScript library, CLI, and open JSON/C
 
 > Interactive web calculator & 16-language fee guides: **[bpsfees.com/en/calculator/](https://bpsfees.com/en/calculator/)**  
 > Interactive 4-exchange fee comparator (Binance vs OKX vs Bybit vs Hyperliquid): **[bpsfees.com/en/compare/](https://bpsfees.com/en/compare/)**  
+> 2025 Binance USDC-M Perpetual Historical Fee Replay: **[bpsfees.com/en/usdc-fee-history/](https://bpsfees.com/en/usdc-fee-history/)**  
 > Full methodology & source links: **[bpsfees.com/methodology/](https://bpsfees.com/methodology/)**  
-> Live machine-readable datasets: **[binance-fees.v1.json](https://bpsfees.com/data/binance-fees.v1.json)**
+> Live machine-readable datasets: **[binance-fees.v1.json](https://bpsfees.com/data/binance-fees.v1.json)** · **[usdc-fee-history.v1.csv](https://bpsfees.com/data/usdc-fee-history.v1.csv)**
 
 ## Why this exists
 
@@ -86,10 +87,21 @@ node bin/cli.js --withdrawal-fee 5 --transfer 500
 - `data/binance-fees.v1.json` — Regular–VIP 9 Spot & USD-M Futures tiers, formulas, and 4-venue base benchmarks
 - `data/binance-spot-fees.v1.csv` — RFC 4180 CSV (Spot Regular–VIP 9)
 - `data/binance-futures-fees.v1.csv` — RFC 4180 CSV (USD-M Futures Regular–VIP 9)
+- `data/usdc-fee-history.v1.csv` — 2025 Binance.com USDC-M perpetual promotional fee windows (3 regimes from `2025-03-05T06:00:00Z` to `2026-03-19T23:59:00Z` VIP 1 cutoff, with official Binance announcement URLs)
+
+### 2025 USDC-M Perpetual Fee Replay Summary
+
+| Window (UTC) | Maker | Regular Taker | VIP 1 Taker |
+| --- | ---: | ---: | ---: |
+| `2025-03-05T06:00Z` – `2025-09-11T08:00Z` | `0.00 bps` | `4.00 bps` | `3.20 bps` |
+| `2025-09-11T08:00Z` – `2025-12-10T08:00Z` | `0.00 bps` | `2.75 bps` | `2.20 bps` |
+| `2025-12-10T08:00Z` – `2026-03-19T23:59Z` | `0.00 bps` | `4.00 bps` | `3.20 bps` |
+
+Interactive replay calculator & full citations: **[bpsfees.com/en/usdc-fee-history/](https://bpsfees.com/en/usdc-fee-history/)**
 
 ## Scope & Disclaimer
 
-Applies to **Binance.com (Global)** standard USDT/USDC trading pairs. Excludes Binance.US, Binance Japan, Binance TR, and temporary zero-fee promotional pairs. Independently maintained by [BasisPoint Research](https://bpsfees.com); not owned by or endorsed by Binance. Always verify live rates inside your Binance Fee Schedule dashboard.
+Applies to **Binance.com (Global)** standard USDT/USDC trading pairs. Excludes Binance.US, Binance Japan, Binance TR, and temporary zero-fee promotional pairs (historical USDC promotional regimes are stored separately in `data/usdc-fee-history.v1.csv`). Regional product and referral program restrictions apply (for example, EU/EEA referral exclusion since July 1, 2026, Turkey retail referral restrictions, and Brazil derivatives restrictions). Independently maintained by [BasisPoint Research](https://bpsfees.com); not owned by or endorsed by Binance. Always verify live rates inside your Binance Fee Schedule dashboard.
 
 ## License
 

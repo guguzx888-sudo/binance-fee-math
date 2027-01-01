@@ -1,6 +1,6 @@
 {
   "name": "binance-fee-math",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Zero-dependency fixed-point Binance.com Global Spot & USD-M Futures fee calculator, VIP 3+ rebate cliff model, BNB break-even math, and open JSON/CSV fee datasets.",
   "license": "MIT",
   "type": "module",
