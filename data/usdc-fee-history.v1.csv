@@ -1,0 +1,4 @@
+venue,market,effective_from_utc,until_exclusive_utc,regular_taker_bps,vip1_taker_bps,maker_bps,source_url,extension_url
+Binance.com,USDC perpetual promotion,2025-03-05T06:00:00Z,2025-09-11T08:00:00Z,4,3.2,0,https://www.binance.com/en/support/announcement/detail/3a0923904f674648b3282d00f55ba65d,https://www.binance.com/en/support/announcement/detail/ebb1be85860b4376b992b29d2f86c086
+Binance.com,USDC perpetual promotion,2025-09-11T08:00:00Z,2025-12-10T08:00:00Z,2.75,2.2,0,https://www.binance.com/en/support/announcement/detail/3fb551d5630f446483c4aa1346513406,
+Binance.com,USDC perpetual promotion,2025-12-10T08:00:00Z,2026-03-19T23:59:00Z,4,3.2,0,https://www.binance.com/en/support/announcement/detail/03180947641b414ebcb9a6c407fe80e2,
